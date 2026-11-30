@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a100c">
+  <title>Sistem Informasi Petani Kopi Giri Mekar</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#form-petani">Langsung ke form petani</a>
+
+  <!-- Header: judul dan menu navigasi -->
+  <header class="hero" id="beranda">
+    <div class="topbar">
+      <a class="brand" href="#beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64">
+            <defs>
+              <radialGradient id="logoCherryL" cx="38%" cy="32%">
+                <stop offset="0" stop-color="#f08a7a"/>
+                <stop offset="0.55" stop-color="#c73d3a"/>
+                <stop offset="1" stop-color="#7d1d24"/>
+              </radialGradient>
+              <radialGradient id="logoCherryR" cx="36%" cy="30%">
+                <stop offset="0" stop-color="#e36a62"/>
+                <stop offset="1" stop-color="#8d2428"/>
+              </radialGradient>
+              <linearGradient id="logoLeaf" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#8fce7a"/>
+                <stop offset="1" stop-color="#1f6b3e"/>
+              </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="31" fill="#120c09"/>
+            <circle cx="32" cy="32" r="28.4" fill="none" stroke="#e4c39a" stroke-width="1.35"/>
+            <path d="M31.5 13.5c.4 5.2-.6 9.2-2.6 13.2" fill="none" stroke="#c9a36a" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M32 16.5c7.2-.6 13.4 2.4 15.2 8.6-6.4.2-11.6-2.2-15.2-8.6z" fill="url(#logoLeaf)"/>
+            <path d="M34.2 18.2c4.2 1.2 8 3.4 10.6 6.2" fill="none" stroke="#174c2e" stroke-width="0.7" stroke-linecap="round"/>
+            <circle cx="24.2" cy="40.2" r="8.4" fill="url(#logoCherryL)"/>
+            <circle cx="37.2" cy="41.6" r="7.3" fill="url(#logoCherryR)"/>
+            <path d="M20.2 36.6c1.3-1.8 3.4-2.4 4.6-1.1" fill="none" stroke="#ffe4dc" stroke-width="1.15" stroke-linecap="round" opacity="0.85"/>
+            <path d="M33.6 38.2c1-1.3 2.6-1.7 3.5-.7" fill="none" stroke="#ffe4dc" stroke-width="0.9" stroke-linecap="round" opacity="0.55"/>
+          </svg>
+        </span>
+        <span>
+          <strong>Giri Mekar</strong>
+          <small>Petani Kopi</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav id="menu" aria-label="Utama">
+        <a href="#beranda">Beranda</a>
+        <a href="#data-petani">Data Petani</a>
+        <a href="#data-panen">Data Panen</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <a class="nav-cta" href="#form-petani">Simpan data</a>
+    </div>
+
+    <div class="hero-layout">
+      <p class="hero-mark" aria-hidden="true">Mekar</p>
+      <div class="hero-copy">
+        <p class="eyebrow">Kelompok Petani Giri Mekar Senang</p>
+        <h1>
+          <span>Sistem Informasi</span>
+          <span>Petani Kopi</span>
+          <span class="ink">Giri Mekar</span>
+        </h1>
+        <p class="lead">Catat petani, luas lahan, dan hasil panen kelompok di satu halaman. Data yang disimpan masuk ke tabel dan ke database.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#form-petani">Isi data petani</a>
+          <a class="btn btn-line" href="#data-panen">Lihat data panen</a>
+        </div>
+        <div class="icon-row" aria-hidden="true">
+          <div class="ico" style="--r:-16deg; --d:0s">
+            <svg viewBox="0 0 64 64"><defs><linearGradient id="gBean" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0b07a"/><stop offset="1" stop-color="#4a2716"/></linearGradient></defs><ellipse cx="32" cy="34" rx="15" ry="22" fill="url(#gBean)" transform="rotate(-22 32 34)"/><path d="M30 16c7 8 7 22 1 34" fill="none" stroke="#2a140c" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </div>
+          <div class="ico" style="--r:10deg; --d:.35s">
+            <svg viewBox="0 0 64 64"><defs><linearGradient id="gLeaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fd18a"/><stop offset="1" stop-color="#1d6a3c"/></linearGradient></defs><path d="M14 40c8-22 28-28 40-28-2 18-12 34-32 38-4-4-6-8-8-10z" fill="url(#gLeaf)"/><path d="M20 42c8-8 16-14 26-20" fill="none" stroke="#14341f" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <div class="ico" style="--r:-6deg; --d:.7s">
+            <svg viewBox="0 0 64 64"><defs><radialGradient id="gCherry" cx="35%" cy="30%"><stop offset="0" stop-color="#ff8d86"/><stop offset="1" stop-color="#9d2430"/></radialGradient></defs><circle cx="26" cy="38" r="12" fill="url(#gCherry)"/><circle cx="40" cy="34" r="11" fill="#c4493a"/><path d="M30 26c2-10 12-16 20-16" fill="none" stroke="#246b3d" stroke-width="3" stroke-linecap="round"/><path d="M42 14c6 1 10 6 12 10" fill="none" stroke="#2f8f55" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage">
+        <div class="pop pop-cherries" data-depth="0.7">
+          <img src="img/cherries.png" alt="" style="--tilt:-8deg">
+        </div>
+        <div class="pop pop-cup" data-depth="1.35">
+          <img src="img/iced-cup.png" alt="" style="--tilt:2deg">
+        </div>
+        <div class="pop pop-beans" data-depth="1.8">
+          <img src="img/beans.png" alt="" style="--tilt:6deg">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="sheet" id="data-petani">
+      <div class="section-head">
+        <p class="eyebrow dark">Buku petani</p>
+        <h2>Data Petani</h2>
+        <p>Isi form, lalu tekan Simpan. Nama dan ID petani wajib diisi. Baris baru muncul di tabel, dan catatan yang sama ditulis ke database.</p>
+      </div>
+
+      <div class="ledger">
+        <!-- Form input data petani -->
+        <form id="form-petani" class="card form-card" novalidate>
+          <div class="card-kicker">Catat petani</div>
+          <div class="form-grid">
+            <label>Nama Petani
+              <input id="namaPetani" name="nama" type="text" maxlength="80" placeholder="Contoh: Neni Kartika" autocomplete="name">
+            </label>
+            <label>NIK atau ID Petani
+              <input id="idPetani" name="nik" type="text" maxlength="32" placeholder="Contoh: GM-2406" autocomplete="off">
+            </label>
+            <label class="span-2">Alamat
+              <input id="alamatPetani" name="alamat" type="text" maxlength="160" placeholder="Contoh: Kp. Sukamaju, Giri Mekar">
+            </label>
+            <label>Luas Lahan (hektare)
+              <span class="unit">
+                <input id="luasLahan" name="luas" type="text" inputmode="decimal" placeholder="1,25">
+                <span>ha</span>
+              </span>
+            </label>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-leaf" id="btnSimpan" type="submit">Simpan</button>
+            <button class="btn btn-ghost" id="btnBatal" type="button" hidden>Batal</button>
+          </div>
+          <p id="pesan" class="pesan" role="status"></p>
+        </form>
+
+        <div class="card table-card">
+          <div class="table-tools">
+            <h3>Daftar petani</h3>
+            <label class="search">Cari nama petani
+              <input id="cariNama" type="search" placeholder="Ketik nama..." autocomplete="off">
+            </label>
+          </div>
+          <div class="table-wrap">
+            <!-- Tabel data petani -->
+            <table id="tabelPetani">
+              <caption class="sr-only">Data petani Giri Mekar</caption>
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>ID Petani</th>
+                  <th>Nama Petani</th>
+                  <th>Alamat</th>
+                  <th>Luas Lahan</th>
+                  <th>Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="isiPetani"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panen" id="data-panen">
+      <div class="pop pop-mocha" data-depth="1.1">
+        <img src="img/mocha.png" alt="" style="--tilt:-4deg">
+      </div>
+      <div class="section-head light">
+        <p class="eyebrow">Catatan kebun</p>
+        <h2>Data Panen</h2>
+        <p>Grafik luas lahan mengikuti data petani. Grafik panen mengikuti timbangan yang sudah masuk ke database.</p>
+      </div>
+
+      <!-- Grafik luas lahan dan data panen -->
+      <div class="chart-grid">
+        <article class="card chart-card">
+          <h3>Luas lahan</h3>
+          <p class="chart-note" id="catatanLahan">Memuat data lahan...</p>
+          <canvas id="grafikLahan" width="640" height="320" aria-label="Grafik luas lahan petani"></canvas>
+        </article>
+        <article class="card chart-card">
+          <h3>Data panen</h3>
+          <p class="chart-note" id="catatanPanen">Memuat data panen...</p>
+          <canvas id="grafikPanen" width="640" height="320" aria-label="Grafik hasil panen per bulan"></canvas>
+        </article>
+      </div>
+
+      <div class="ledger panen-grid">
+        <form id="form-panen" class="card form-card" novalidate>
+          <div class="card-kicker">Catat panen</div>
+          <div class="form-grid">
+            <label class="span-2">Petani
+              <select id="panenPetani" name="petani_id"></select>
+            </label>
+            <label>Bulan
+              <select id="panenBulan" name="bulan"></select>
+            </label>
+            <label>Tahun
+              <input id="panenTahun" name="tahun" type="number" min="2000" max="2100" value="2026">
+            </label>
+            <label>Jumlah (kg)
+              <input id="panenKg" name="jumlah_kg" type="text" inputmode="decimal" placeholder="80">
+            </label>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-leaf" type="submit">Simpan panen</button>
+          </div>
+          <p id="pesanPanen" class="pesan" role="status"></p>
+        </form>
+        <div class="card table-card">
+          <div class="table-tools">
+            <h3>Timbangan tercatat</h3>
+          </div>
+          <div class="table-wrap short">
+            <table>
+              <caption class="sr-only">Data panen</caption>
+              <thead>
+                <tr>
+                  <th>No</th>
+                  <th>Bulan</th>
+                  <th>Nama Petani</th>
+                  <th>Jumlah</th>
+                </tr>
+              </thead>
+              <tbody id="isiPanen"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="kontak" id="kontak">
+      <article>
+        <p class="eyebrow">Sekretariat kelompok</p>
+        <h2>Kontak</h2>
+        <p>Kelompok Petani Giri Mekar Senang. Pencatatan dibuka di balai kebun setiap hari panen, pagi setelah timbang.</p>
+        <ul>
+          <li><span>Kelompok</span> Giri Mekar Senang</li>
+          <li><span>Tempat</span> Balai pertemuan kebun, Giri Mekar</li>
+          <li><span>Catatan</span> Lewat form di halaman ini, data masuk ke database kelompok</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Sistem Informasi Petani Kopi Giri Mekar</p>
+    <p>Kelompok Petani Giri Mekar Senang</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="dialogHapus">
+    <h3>Hapus data petani?</h3>
+    <p id="teksHapus"></p>
+    <div class="form-actions">
+      <button class="btn btn-danger" id="btnHapusYa" type="button">Hapus</button>
+      <button class="btn btn-ghost" id="btnHapusBatal" type="button">Batal</button>
+    </div>
+  </dialog>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
